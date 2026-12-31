@@ -4,7 +4,13 @@
 
 </p>
 
-# 👋 Hi, I'm Uma Jakalase!
+---
+
+<h1>
+ <p align="center">
+ 👋 Hi, I'm Uma Jakalase! 
+ </p>
+</h1>
 
 ### 💻 Third-Year Computer Science Student | Aspiring Software Developer
 
@@ -12,7 +18,11 @@ I'm a third-year Computer Science student passionate about technology, software 
 
 I'm continuously learning, building projects and expanding my technical knowledge. I'm currently looking for **internship opportunities and entry-level positions** where I can gain practical experience, contribute to projects and grow within the tech industry.
 
-✨ **Curious by nature, driven by technology.**
+<p align="center">
+ <strong>
+  ⭐ ...Curious by nature, driven by technology... ⭐
+ </strong>
+</p> 
 
 ---
 
@@ -74,5 +84,7 @@ I'm continuously learning, building projects and expanding my technical knowledg
 ---
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+ <strong> 
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories ⭐
+ </strong>
 </p>
