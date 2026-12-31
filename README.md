@@ -1,16 +1,72 @@
-## Hi there 👋
+# 👋 Hi, I'm Uma Jakalase!
 
-<!--
-**UJakalase/UJakalase** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Third-Year Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a third-year Computer Science student passionate about technology, software development, and solving real-world problems through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm continuously learning, building projects and expanding my technical knowledge. I'm currently looking for **internship opportunities and entry-level positions** where I can gain practical experience, contribute to projects and grow within the tech industry.
+
+✨ **Curious by nature, driven by technology.**
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cs,js,python,kotlin" />
+</p>
+
+### Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,github,docker,vscode,visualstudio" />
+</p>
+
+---
+
+## 🚀 What I'm Currently Focused On
+
+- 📚 Strengthening my software development skills.
+- 💡 Building practical projects and expanding my portfolio.
+- 🌐 Exploring front-end development and modern web technologies.
+- ☁️ Learning more about cloud computing and DevOps.
+- 🤝 Looking for opportunities to gain real-world industry experience.
+
+---
+
+## 🌱 A Little More About Me
+
+- 🎓 Third-year Computer Science student.
+- 💻 Interested in software development and technology.
+- 🧩 Enjoy learning new technologies and solving problems.
+- 🚀 Always looking for opportunities to learn, collaborate and grow.
+
+---
+
+## 🤝 Let's Connect!
+
+<p align="left">
+  <a href="https://github.com/UJakalase">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR-LINKEDIN-URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR-EMAIL-ADDRESS">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+</p>
