@@ -1,3 +1,9 @@
+
+<p align="center">
+ <img width="1186" height="798" alt="README BANNER" src="https://github.com/user-attachments/assets/2194eb33-8c05-4b94-9b4c-a4ab26f27a86" />
+
+</p>
+
 # 👋 Hi, I'm Uma Jakalase!
 
 ### 💻 Third-Year Computer Science Student | Aspiring Software Developer
