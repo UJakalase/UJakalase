@@ -57,10 +57,10 @@ I'm continuously learning, building projects and expanding my technical knowledg
   <a href="https://github.com/UJakalase">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR-LINKEDIN-URL">
+  <a href="https://www.linkedin.com/in/uma-jakalase-aa8b78377/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:YOUR-EMAIL-ADDRESS">
+  <a href="mailto:usjakalase@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
